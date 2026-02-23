@@ -1,0 +1,4 @@
+
+  CREATE TABLE "STG_CNPJ_EXCEL" 
+   (	"CNPJ" VARCHAR2(50)
+   ) ;
