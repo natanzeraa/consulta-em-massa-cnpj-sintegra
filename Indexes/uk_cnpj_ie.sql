@@ -1,0 +1,3 @@
+
+  CREATE UNIQUE INDEX "UK_CNPJ_IE" ON "CNPJ_IE" ("CNPJ", "UF", "IE") 
+  ;
